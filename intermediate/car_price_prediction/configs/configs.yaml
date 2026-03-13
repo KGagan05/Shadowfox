@@ -1,0 +1,14 @@
+data:
+  raw_path: data/raw/car_data.csv
+  processed_path: data/processed/car_data_cleaned.csv
+
+model:
+  test_size: 0.2
+  random_state: 42
+  n_estimators: 200
+  max_depth: 10
+
+paths:
+  model_save: models/car_price_model.pkl
+  scaler_save: models/scaler.pkl
+  results_dir: results/

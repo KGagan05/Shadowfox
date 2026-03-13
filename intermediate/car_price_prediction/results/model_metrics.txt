@@ -1,0 +1,2 @@
+Model: RandomForestRegressor
+R2 Score: 0.9632677753273302
